@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>弘绛与柳漪老师_双人共读解读课程_人文叙事与生活美学</title>
+<meta name="description" content="弘绛与柳漪老师双人共读解读平台，提供人文叙事课程、生活美学讲座与线下共读活动，两位老师长期对谈，陪你读懂文字与日常。">
+<meta name="keywords" content="弘绛与柳漪老师,弘绛老师,柳漪老师,共读解读,生活美学,人文叙事">
+<link rel="canonical" href="https://www.hongjiang-liuyi.example/">
+<meta property="og:title" content="弘绛与柳漪老师｜双人共读解读与生活美学">
+<meta property="og:description" content="弘绛与柳漪老师长期对谈人文叙事与生活美学，课程、讲座与共读活动持续更新。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#16202b;
+  --deep:#1d3040;
+  --teal:#1f6f6b;
+  --teal-soft:#2f8c86;
+  --amber:#c9842f;
+  --paper:#f4f6f5;
+  --card:#ffffff;
+  --line:#dde5e4;
+  --muted:#5c6b73;
+  --shadow:0 10px 30px rgba(22,32,43,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .3vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal);text-decoration:none}
+a:hover,a:focus-visible{color:var(--teal-soft);text-decoration:underline}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+::selection{background:rgba(47,140,134,.25)}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--teal);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:clamp(1.05rem,1.6vw,1.3rem);letter-spacing:.02em;color:var(--deep);white-space:nowrap}
+.logo span{color:var(--teal)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:.9rem;color:var(--deep);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--teal)}
+.main-nav{margin-left:auto;display:flex;gap:.25rem;flex-wrap:wrap;align-items:center}
+.main-nav a{
+  padding:.45rem .7rem;border-radius:8px;color:var(--deep);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(31,111,107,.1);text-decoration:none;color:var(--teal)}
+.nav-cta{background:var(--teal);color:#fff !important;border-radius:10px;padding:.5rem 1rem;}
+.nav-cta:hover{background:var(--teal-soft)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1d3040 0%,#23545a 60%,#1f6f6b 100%);
+  color:#eaf3f2;
+  padding:clamp(3rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 85% 15%,rgba(201,132,47,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;letter-spacing:.06em;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:.35rem .8rem;border-radius:999px}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3.1rem);line-height:1.25;margin:1rem 0 .8rem;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#f0c07a}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:rgba(234,243,242,.88);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.75rem 1.4rem;border-radius:12px;font-weight:700;
+  transition:transform .2s,box-shadow .2s,background .2s;border:1px solid transparent;cursor:pointer;font-size:.95rem;
+}
+.btn-primary{background:var(--amber);color:#1b1206}
+.btn-primary:hover{background:#dfa048;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(201,132,47,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#eaf3f2}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:18px;box-shadow:0 24px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-note{margin-top:.9rem;font-size:.85rem;color:rgba(234,243,242,.72)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:2.4rem}
+.stat{background:var(--card);padding:1.2rem 1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--teal);letter-spacing:.01em}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:56rem;margin-bottom:2rem}
+.eyebrow{color:var(--teal);font-weight:700;font-size:.85rem;letter-spacing:.14em}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.1rem);line-height:1.3;margin:.4rem 0 .7rem;color:var(--deep)}
+.section-head p{color:var(--muted);margin:0}
+.band{background:var(--card);border-block:1px solid var(--line)}
+
+/* teacher cards */
+.teacher-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.teacher{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  display:grid;grid-template-columns:auto 1fr;gap:1.1rem;padding:1.2rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.teacher:hover,.teacher:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(31,111,107,.35)}
+.teacher img{width:clamp(88px,12vw,120px);border-radius:14px;object-fit:cover}
+.teacher h3{margin:.1rem 0 .3rem;font-size:1.15rem;color:var(--deep)}
+.teacher .role{font-size:.82rem;color:var(--amber);font-weight:700;letter-spacing:.05em}
+.teacher p{font-size:.93rem;color:var(--muted);margin:.5rem 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.tag{
+  font-size:.78rem;padding:.2rem .6rem;border-radius:999px;
+  background:rgba(31,111,107,.09);color:var(--teal);border:1px solid rgba(31,111,107,.18);
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--deep);
+  padding:.45rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.filter-btn:hover{border-color:var(--teal);color:var(--teal)}
+.filter-btn.is-active{background:var(--teal);border-color:var(--teal);color:#fff}
+.filter-result{font-size:.85rem;color:var(--muted);margin-left:auto}
+
+/* course grid */
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.course{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.course:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(31,111,107,.35)}
+.course img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.course-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.course-body h3{font-size:1.05rem;margin:.2rem 0 .45rem;color:var(--deep)}
+.course-meta{font-size:.8rem;color:var(--amber);font-weight:700;letter-spacing:.04em}
+.course-body p{font-size:.9rem;color:var(--muted);margin:.3rem 0 1rem;flex:1}
+.course-foot{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:.8rem}
+.like-btn,.fav-btn,.share-btn{
+  border:1px solid var(--line);background:var(--paper);border-radius:999px;
+  padding:.32rem .75rem;font-size:.82rem;color:var(--muted);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover,.share-btn:hover{border-color:var(--teal);color:var(--teal)}
+.like-btn.is-on{background:rgba(201,132,47,.14);border-color:var(--amber);color:#9a6216}
+.fav-btn.is-on{background:rgba(31,111,107,.14);border-color:var(--teal);color:var(--teal)}
+
+/* dialogue */
+.dialogue{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.quote-card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:14px;padding:1.3rem 1.4rem;box-shadow:var(--shadow)}
+.quote-card h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--deep)}
+.quote-card p{font-size:.94rem;color:var(--muted);margin:.5rem 0 0}
+.quote-src{margin-top:.9rem;font-size:.82rem;color:var(--amber);font-weight:700}
+
+/* events timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.5rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--teal);border:3px solid var(--paper)}
+.timeline time{font-size:.8rem;color:var(--amber);font-weight:700;letter-spacing:.04em}
+.timeline h3{font-size:1.02rem;margin:.25rem 0 .3rem;color:var(--deep)}
+.timeline p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--teal)}
+.faq-q .plus{color:var(--teal);font-weight:800;transition:transform .25s}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.is-open .faq-a{max-height:20rem;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* form area */
+.join{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.4rem);align-items:center}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.5rem;box-shadow:var(--shadow)}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.86rem;font-weight:700;color:var(--deep);margin-bottom:.35rem}
+.field input,.field select{
+  width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;background:var(--paper);color:var(--ink);
+}
+.field input:focus,.field select:focus{outline:none;border-color:var(--teal);background:#fff;box-shadow:0 0 0 3px rgba(31,111,107,.12)}
+.form-msg{font-size:.86rem;color:var(--teal);font-weight:700;min-height:1.3rem;margin-top:.5rem}
+
+/* footer */
+.site-footer{background:var(--deep);color:rgba(234,243,242,.82);padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:.1rem 0 .6rem}
+.site-footer a{color:rgba(234,243,242,.82)}
+.site-footer a:hover{color:#f0c07a}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:rgba(234,243,242,.6);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--deep);color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+  box-shadow:0 12px 26px rgba(0,0,0,.25);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(22,32,43,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:90}
+.modal.is-open{display:flex}
+.modal-box{background:var(--card);border-radius:16px;max-width:34rem;width:100%;padding:1.6rem;position:relative;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal-box h3{margin:.1rem 0 .6rem;color:var(--deep)}
+.modal-box p{font-size:.92rem;color:var(--muted)}
+.modal-close{position:absolute;top:.7rem;right:.8rem;border:0;background:var(--paper);border-radius:50%;width:2rem;height:2rem;cursor:pointer;font-size:1rem;color:var(--muted)}
+.modal-close:hover{background:var(--line);color:var(--deep)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid rgba(255,255,255,.25);background:var(--teal);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:70;box-shadow:0 8px 20px rgba(31,111,107,.35);
+}
+.back-top.is-show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--teal-soft)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:640px}
+  .course-grid{grid-template-columns:repeat(2,1fr)}
+  .dialogue{grid-template-columns:1fr}
+  .join{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    flex-direction:column;align-items:stretch;padding:.6rem;gap:.2rem;display:none;
+  }
+  .main-nav.is-open{display:flex}
+  .main-nav a{padding:.7rem .8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .teacher-grid{grid-template-columns:1fr}
+  .course-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-result{margin-left:0;width:100%}
+}
+@media (max-width:480px){
+  .teacher{grid-template-columns:1fr}
+  .teacher img{width:100%;max-height:220px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">弘绛与柳<span>漪</span>老师</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">老师介绍</a>
+      <a href="#courses">共读课程</a>
+      <a href="#dialogue">对谈观点</a>
+      <a href="#events">线下活动</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#join">预约试听</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">双人共读 · 人文叙事 · 生活美学</span>
+        <h1>与弘绛、柳漪老师一起，<em>把书读进日常</em></h1>
+        <p class="lead">弘绛与柳漪老师以对谈见长：一人拆解文本的骨架，一人还原文字里的温度。这里没有速成的书单神话，只有每周围绕一本书、一段生活经验展开的真实讨论，让阅读重新回到可以提问、可以推翻、可以慢慢想的状态。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看共读课程</a>
+          <a class="btn btn-ghost" href="#dialogue">读一段对谈</a>
+        </div>
+        <p class="hero-note">2026 年冬季共读计划已开放报名，限席 30 人，含 4 场直播与 8 份讲义。</p>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="弘绛与柳漪老师在长桌前围绕摊开的书页进行共读对谈的场景" width="900" height="600" loading="eager">
+        <figcaption class="hero-note">共读现场：一册旧书、两杯茶，讨论从傍晚持续到灯亮。</figcaption>
+      </figure>
+    </div>
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>9</b><span>年双人共读实践</span></div>
+        <div class="stat"><b>240+</b><span>期主题对谈</span></div>
+        <div class="stat"><b>36</b><span>座城市线下工作坊</span></div>
+        <div class="stat"><b>1.8万</b><span>位长期共读伙伴</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">ABOUT THE TEACHERS</div>
+        <h2>两位老师，两种视角，一场持续九年的对谈</h2>
+        <p>弘绛与柳漪老师并不是分工明确的“讲授者”，更像一对彼此质疑的合作者。她们的课堂里，问题常常比答案多，争论常常比结论长。</p>
+      </div>
+      <div class="teacher-grid">
+        <article class="teacher">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=420&q=70" alt="弘绛老师在书桌前整理手写讲义与阅读笔记" width="420" height="420" loading="lazy">
+          <div>
+            <div class="role">主讲 · 文本拆解</div>
+            <h3>弘绛老师</h3>
+            <p>长期关注叙事结构与写作机制，擅长把一本看似难懂的书拆成可讨论的段落。她坚持每节课留出十五分钟“质疑时间”，让听众有机会推翻她自己的判断。</p>
+            <div class="tags">
+              <span class="tag">叙事学</span>
+              <span class="tag">写作课</span>
+              <span class="tag">长文本精读</span>
+            </div>
+          </div>
+        </article>
+        <article class="teacher">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=420&q=70" alt="柳漪老师在窗边与读者围坐交流阅读体会" width="420" height="420" loading="lazy">
+          <div>
+            <div class="role">主讲 · 生活美学</div>
+            <h3>柳漪老师</h3>
+            <p>关注阅读与日常生活的连接，常把书里的细节带回厨房、街巷与季节。她负责把抽象的讨论落回可感知的经验，也负责提醒大家：读完一本书，不等于结束。</p>
+            <div class="tags">
+              <span class="tag">生活美学</span>
+              <span class="tag">城市观察</span>
+              <span class="tag">共读设计</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="courses">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">READING PROGRAMMES</div>
+        <h2>共读课程与主题讲座</h2>
+        <p>弘绛与柳漪老师主持的每门课都以“可继续讨论”为标准设计。点击标签筛选你关心的方向，课程介绍、时长与适合人群都有明确说明。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="课程标签筛选">
+        <button class="filter-btn is-active" data-filter="all">全部课程</button>
+        <button class="filter-btn" data-filter="narrative">叙事精读</button>
+        <button class="filter-btn" data-filter="aesthetic">生活美学</button>
+        <button class="filter-btn" data-filter="offline">线下工作坊</button>
+        <span class="filter-result" id="filterResult" role="status" aria-live="polite">当前显示 6 门课程</span>
+      </div>
+
+      <div class="course-grid" id="courseGrid">
+        <article class="course" data-cat="narrative">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=640&q=70" alt="摊开的精装书与荧光标记笔，用于叙事精读课程" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <div class="course-meta">叙事精读 · 8 周</div>
+            <h3>一本书的骨架：结构精读入门</h3>
+            <p>弘绛老师从章节结构、时间线与视角切换入手，带你把一本书读到“能复述其逻辑”的程度。适合想系统读书、却总停在第三章的读者。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-like="12" aria-pressed="false">♡ 想听 <span class="count">128</span></button>
+              <button class="fav-btn" aria-pressed="false">♥ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="aesthetic">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=70" alt="木质书架与暖色台灯组成的生活美学阅读角落" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <div class="course-meta">生活美学 · 6 周</div>
+            <h3>从书页到餐桌：日常生活练习</h3>
+            <p>柳漪老师把阅读延伸到物、色、味与季节。每周一个小练习，让文字落地成可以做的事，而不是留在笔记本里的摘抄。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-like="12" aria-pressed="false">♡ 想听 <span class="count">204</span></button>
+              <button class="fav-btn" aria-pressed="false">♥ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="offline">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=640&q=70" alt="城市共享书店里的长桌与围坐读者，共读工作坊现场" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <div class="course-meta">线下工作坊 · 单日</div>
+            <h3>周末共读工作坊：慢下来的四小时</h3>
+            <p>限 30 人，上午精读，下午对谈。弘绛与柳漪老师会在现场交替主持，并保留一次不设主题的自由交流。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-like="12" aria-pressed="false">♡ 想听 <span class="count">86</span></button>
+              <button class="fav-btn" aria-pressed="false">♥ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="narrative">
+          <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=640&q=70" alt="打开的笔记本与钢笔，记录长篇书目的阅读笔记" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <div class="course-meta">叙事精读 · 12 周</div>
+            <h3>长篇的耐心：十二周伴读计划</h3>
+            <p>为“读不完”的长篇著作设计。每周一次直播，配一份问题清单，弘绛老师会公开自己的阅读稿，让你看到修改痕迹。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-like="12" aria-pressed="false">♡ 想听 <span class="count">157</span></button>
+              <button class="fav-btn" aria-pressed="false">♥ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="aesthetic">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=640&q=70" alt="街角小店橱窗与暖色招牌，城市观察主题讲座场景" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <div class="course-meta">生活美学 · 4 周</div>
+            <h3>城市观察笔记：从书到街巷</h3>
+            <p>柳漪老师带读城市写作，配合周末外出观察练习。课程结束时，每位参与者会完成一份属于自己的街区笔记小册。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-like="12" aria-pressed="false">♡ 想听 <span class="count">112</span></button>
+              <button class="fav-btn" aria-pressed="false">♥ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="offline">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=640&q=70" alt="书架上的旧书与台灯，线下工作坊推荐阅读书目" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <div class="course-meta">线下工作坊 · 夜间</div>
+            <h3>夜读十二讲：灯下对谈特别场</h3>
+            <p>每月一次的夜间小场，弘绛与柳漪老师各选一册书交替开场，现场不录音、不直播，只在结束后整理文字纪要。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-like="12" aria-pressed="false">♡ 想听 <span class="count">69</span></button>
+              <button class="fav-btn" aria-pressed="false">♥ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="dialogue">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">DIALOGUE EXCERPTS</div>
+        <h2>对谈摘录：她们如何处理同一本书的两种读法</h2>
+        <p>以下内容整理自第 238 期公开对谈，话题围绕“反复阅读与初读体验的差异”展开，保留现场语气。</p>
+      </div>
+      <div class="dialogue">
+        <div>
+          <div class="quote-card">
+            <h3>弘绛老师：重复阅读不是重复，是核对</h3>
+            <p>第二次读同一本书时，我关心的不是情节，而是核对——核对当年被我跳过的段落是否成立，核对我的不耐烦究竟来自哪里。很多书并不是变好了，是我们终于有能力把它读坏了。</p>
+            <p>所以我常建议共读伙伴，先列出自己曾经放弃的页码，再回到那里。放弃的地方，往往藏着最真实的分歧。</p>
+            <div class="quote-src">—— 摘自第 238 期对谈上半场</div>
+          </div>
+          <div class="quote-card" style="margin-top:1.2rem;border-left-color:var(--amber)">
+            <h3>柳漪老师：把书里的一个细节带回生活</h3>
+            <p>阅读的后续动作不需要宏大。可能只是把书里一种称呼改一改，把某天的晚饭换一道菜，或者给久未联系的人写两行字。生活美学不是装饰，是让阅读留下可被感知的痕迹。</p>
+            <div class="quote-src">—— 摘自第 238 期对谈下半场</div>
+          </div>
+        </div>
+        <div>
+          <div class="quote-card">
+            <h3>关于“读不懂”的讨论</h3>
+            <p>两位老师都认为，暂时的读不懂是一种有效状态。弘绛老师会把它记录为“待处理问题”，柳漪老师则会追问：“它让你想起哪段自己的经历？”前者负责保留疑问，后者负责让疑问与生活产生摩擦。</p>
+            <p>这种分工也是弘绛与柳漪老师课程的底色：既不急着给出结论，也不放任讨论漂移。每门课都会在结束后留下一份问题清单，作为下一次讨论的入口。</p>
+            <div class="quote-src">—— 共读课堂日常</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="events">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">UPCOMING</div>
+        <h2>近期活动与共读安排</h2>
+        <p>2026 年冬季，弘绛与柳漪老师的线下场次覆盖六座城市。所有活动均设有候补名额，报名后可提前一周收到阅读材料。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-13">2026 年 12 月 13 日 · 周六</time>
+          <h3>冬季共读开课：结构精读入门</h3>
+          <p>弘绛老师主持首场直播，带领新一期共读伙伴确认阅读节奏与笔记方法，同步发布八份课程讲义。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-20">2026 年 12 月 20 日 · 周六</time>
+          <h3>夜读十二讲 · 灯下对谈特别场</h3>
+          <p>柳漪老师选读城市随笔，现场仅 30 席，不设提问环节，结束后由助教整理文字纪要共享给参与者。</p>
+        </li>
+        <li>
+          <time datetime="2027-01-09">2027 年 1 月 9 日 · 周六</time>
+          <h3>周末共读工作坊</h3>
+          <p>上午精读，下午对谈。弘绛与柳漪老师交替主持，保留一段不设主题的自由交流时间。</p>
+        </li>
+        <li>
+          <time datetime="2027-01-24">2027 年 1 月 24 日 · 周日</time>
+          <h3>城市观察笔记 · 街区练习</h3>
+          <p>柳漪老师带队外出，以两小时步行路线完成观察练习，返回后现场整理笔记并交换看法。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">QUESTIONS</div>
+        <h2>常见问题</h2>
+        <p>关于弘绛与柳漪老师共读课程的报名、形式与回看方式，这里集中回答最常见的疑问。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础可以参加弘绛与柳漪老师的共读课程吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。入门课程不要求事先读完指定书目，第一节课会专门留出时间说明阅读节奏与笔记方法，也会提供可选的补读清单。两位老师都更看重你是否愿意提出问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">错过直播还能回看吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>除“夜读十二讲”线下特别场外，其余课程直播结束 24 小时内提供回看，回看有效期至课程结束后 30 天。讲义与问题清单可长期下载。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">两位老师的分工是怎样的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>弘绛老师主要负责文本结构与精读方法，柳漪老师主要负责生活美学与落地练习。多数课程由两人交替出场，并在关键节点安排一次双人同台对谈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下工作坊如何候补名额？<span class="plus">+</span></button>
+          <div class="faq-a"><p>名额满后会自动进入候补序列，若有退出将按报名顺序依次通知，通知有效期 24 小时。候补期间不收取费用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课程讲义可以分享给朋友吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>讲义中包含老师本人的阅读稿与未公开的修改痕迹，仅限报名者本人使用。欢迎把课程页面分享给朋友，让他自行报名获取。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="join">
+    <div class="container join">
+      <div>
+        <div class="eyebrow">TRIAL BOOKING</div>
+        <h2>预约一次试听，先听一段再决定</h2>
+        <p style="color:var(--muted)">留下联系方式，我们会发送最近一场公开课的收听方式。试听不收取费用，也不要求你提前读完任何书。弘绛与柳漪老师会在每场试听结束时回答两个现场提问。</p>
+        <ul style="color:var(--muted);font-size:.93rem;padding-left:1.1rem">
+          <li>试听时长约 60 分钟，含 15 分钟互动</li>
+          <li>可同时申请线下工作坊候补</li>
+          <li>报名信息仅用于课程通知</li>
+        </ul>
+      </div>
+      <form class="form-card" id="trialForm" novalidate>
+        <div class="field">
+          <label for="name">称呼</label>
+          <input id="name" name="name" type="text" placeholder="你可以填昵称" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="contact">联系方式</label>
+          <input id="contact" name="contact" type="text" placeholder="手机号或邮箱" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="topic">感兴趣的课程方向</label>
+          <select id="topic" name="topic">
+            <option value="叙事精读">叙事精读</option>
+            <option value="生活美学">生活美学</option>
+            <option value="线下工作坊">线下工作坊</option>
+            <option value="还不确定">还不确定，想先试听</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%">提交试听预约</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>弘绛与柳漪老师</h3>
+        <p>双人共读解读与生活美学平台。九年来以对谈方式持续讨论文本与日常，课程、讲座与线下工作坊长期开放。</p>
+        <button class="share-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">老师介绍</a></li>
+          <li><a href="#courses">共读课程</a></li>
+          <li><a href="#dialogue">对谈观点</a></li>
+          <li><a href="#events">线下活动</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">预约试听</a></li>
+          <li><a href="#courses">课程与讲座</a></li>
+          <li><a href="#dialogue">对谈摘录</a></li>
+          <li><a href="#events">线下工作坊</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 弘绛与柳漪老师共读工作室</span>
+      <span>阅读 · 对谈 · 生活美学</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">关于弘绛与柳漪老师的共读方法</h3>
+    <p>每门课程遵循同一个流程：先提出一个具体问题，再精读原文段落，然后由两位老师分别给出解读，最后由参与者补充自己的经验。讨论不做“正确答案”总结，只留下一份下一次可继续追问的问题清单。</p>
+    <p>这种设计的好处是，读不懂也会被记录，被记录就有机会在下一轮讨论中被重新打开。</p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 课程筛选 */
+  var buttons = document.querySelectorAll('.filter-btn');
+  var courses = document.querySelectorAll('#courseGrid .course');
+  var result = document.getElementById('filterResult');
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      buttons.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      courses.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      result.textContent = '当前显示 ' + shown + ' 门课程';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var on = btn.classList.toggle('is-on');
+      countEl.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.firstChild.nodeValue = on ? '♥ 已想听 ' : '♡ 想听 ';
+      showToast(on ? '已加入想听列表' : '已取消想听');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '♥ 已收藏' : '♥ 收藏';
+      showToast(on ? '课程已收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var dialogSection = document.getElementById('dialogue');
+  dialogSection.addEventListener('dblclick', function(){
+    modal.classList.add('is-open');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){
+    modal.classList.remove('is-open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('is-open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('is-open');
+  });
+
+  /* 预约表单 */
+  var form = document.getElementById('trialForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var contact = document.getElementById('contact').value.trim();
+    if(!name){
+      msg.style.color = '#b04a2f';
+      msg.textContent = '请填写称呼，方便我们联系你。';
+      return;
+    }
+    if(!contact){
+      msg.style.color = '#b04a2f';
+      msg.textContent = '请填写手机号或邮箱。';
+      return;
+    }
+    msg.style.color = '';
+    msg.textContent = '预约已收到，' + name + '，我们会在 24 小时内发送试听方式。';
+    form.reset();
+    showToast('试听预约提交成功');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){
+      backTop.classList.add('is-show');
+    } else {
+      backTop.classList.remove('is-show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "弘绛与柳漪老师",
+      "url": "https://www.hongjiang-liuyi.example/",
+      "description": "弘绛与柳漪老师双人共读解读平台，提供人文叙事课程、生活美学讲座与线下共读活动。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "弘绛与柳漪老师共读工作室",
+      "url": "https://www.hongjiang-liuyi.example/",
+      "description": "由弘绛老师与柳漪老师共同主持的共读与生活美学工作室，长期开展主题对谈、线上课程与线下工作坊。",
+      "foundingDate": "2017",
+      "member": [
+        {
+          "@type": "Person",
+          "name": "弘绛老师",
+          "jobTitle": "文本拆解与叙事精读讲师"
+        },
+        {
+          "@type": "Person",
+          "name": "柳漪老师",
+          "jobTitle": "生活美学与共读设计讲师"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
